@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-11T01:56:14.170Z",
+  "items": {
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-07T15:36:19.183Z",
+      "last_pushed_at": "2026-12-07T15:36:19.183Z",
+      "language": "python",
+      "lines": 13
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-07T15:42:05.033Z",
+      "last_pushed_at": "2026-12-07T15:42:05.033Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-07T15:45:55.687Z",
+      "last_pushed_at": "2026-12-07T15:45:55.687Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-07T15:48:29.291Z",
+      "last_pushed_at": "2026-12-07T15:48:29.291Z",
+      "language": "python",
+      "lines": 8
+    }
+  }
+}
