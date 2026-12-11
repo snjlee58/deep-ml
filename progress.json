@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:56:19.353Z",
+  "generated_at": "2026-12-11T01:56:21.713Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -110,7 +110,7 @@
       "url": "https://www.deep-ml.com/problems/2",
       "path": "problems/0002-transpose-of-a-matrix",
       "first_solved_at": "2026-12-11T01:55:23.822Z",
-      "last_pushed_at": "2026-12-11T01:55:23.822Z",
+      "last_pushed_at": "2026-12-11T01:56:21.142Z",
       "language": "python",
       "lines": 23
     }
