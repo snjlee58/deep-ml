@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:56:16.922Z",
+  "generated_at": "2026-12-11T01:56:19.353Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -62,7 +62,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-11T01:28:03.098Z",
-      "last_pushed_at": "2026-12-11T01:28:03.098Z"
+      "last_pushed_at": "2026-12-11T01:56:19.350Z"
     },
     "math:9": {
       "kind": "math",
@@ -73,7 +73,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-12-11T01:30:20.128Z",
-      "last_pushed_at": "2026-12-11T01:30:20.128Z"
+      "last_pushed_at": "2026-12-11T01:56:19.350Z"
     },
     "problem:83": {
       "kind": "problem",
